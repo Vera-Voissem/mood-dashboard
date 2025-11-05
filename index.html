@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Mood Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>How are you feeling today?</h1>
+    <div class="buttons">
+      <button onclick="setMood('happy')">😊 Happy</button>
+      <button onclick="setMood('calm')">😌 Calm</button>
+      <button onclick="setMood('tired')">😴 Tired</button>
+      <button onclick="setMood('sad')">😢 Sad</button>
+    </div>
+    <p id="message">Pick a mood above 👆</p>
+  </div>
+  <h3 class="signature">Made by Vera Voissem</h3>
+  <script src="script.js"></script>
+</body>
+</html>
